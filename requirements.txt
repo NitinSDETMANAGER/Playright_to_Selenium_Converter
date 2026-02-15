@@ -1,0 +1,4 @@
+selenium
+playwright
+webdriver-manager
+pytest
